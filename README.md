@@ -6,7 +6,7 @@ I build complete products, from the mobile app and REST API to the machine-learn
 
 - 🎓 **PFE:** an ML clinical decision-support system that predicts kidney-function risk for CKD patients fasting during Ramadan (Random Forest, SHAP/LIME, Streamlit dashboard for doctors)
 - 💼 **Internship at MajestEYE:** Smart-Jend, a Flutter + Spring Boot local services platform for the Jendouba region
-- 🚀 **Side projects:** M.HPDFTOOL (free PDF tools website in Arabic, French and English) and Khademny (home-services booking app)
+- 🚀 **Side projects:** GSM Stock Manager (desktop POS & stock app for phone shops), M.HPDFTOOL (free PDF tools website in Arabic, French and English) and Khademny (home-services booking app)
 - 🌍 Arabic · English · French
 - 🔎 Open to junior full-stack / AI engineer roles
 
@@ -16,6 +16,7 @@ I build complete products, from the mobile app and REST API to the machine-learn
 |---|---|
 | Frontend & mobile | React, Next.js, React Native (Expo), Flutter, TypeScript, Tailwind CSS |
 | Backend | Spring Boot (Java), Express (Node.js), Django, REST APIs, JWT |
+| Desktop | Python, PySide6 (Qt) |
 | AI / Data | Python, scikit-learn, XGBoost, SHAP, LIME, pandas, Streamlit |
 | Databases | PostgreSQL, MySQL, SQLite, Firebase |
 | DevOps & cloud | Git, Docker, GitHub Actions, Jenkins, GitLab CI, AWS (EC2, RDS), Netlify |
@@ -27,6 +28,7 @@ I build complete products, from the mobile app and REST API to the machine-learn
 |---|---|---|
 | [CKD Ramadan Risk Predictor](https://github.com/xXmouhibXx/ckd-ramadan-risk-predictor) | ML risk prediction + doctor dashboard (PFE) | Python · scikit-learn · SHAP · Streamlit |
 | [Smart-Jend](https://github.com/xXmouhibXx/smart-jend) | Full-stack local services platform (internship) | Flutter · Spring Boot · PostgreSQL · JWT |
+| [GSM Stock Manager](https://github.com/xXmouhibXx/gsm-stock-manager) | Desktop POS & stock management for phone shops: barcode scanning, cash reports, seller control | Python · PySide6 · SQLite |
 | [M.HPDFTOOL](https://github.com/xXmouhibXx/mhpdftool) | Free in-browser PDF tools, with OCR | JavaScript · pdf.js · Tesseract.js |
 | [Pentest Lab](https://github.com/xXmouhibXx/pentest-lab-portfolio) | Recon and audit scripts + pentest report | Bash · Linux |
 | [DevOps TP](https://github.com/xXmouhibXx/devops-tp) | CI/CD pipelines for a Flask app | Docker · Jenkins · GitHub Actions · GitLab CI |
